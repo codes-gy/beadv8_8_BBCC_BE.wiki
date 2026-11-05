@@ -7,13 +7,13 @@
 
 - [프로젝트 소개](Planning-Intro)
 - [범위와 일정](Planning-Scope)
-- [전체 그림](Planning-Architecture)
 - [주요 정책](Planning-Policies)
+- [용어](Planning-Glossary)
+- [전체 그림](Planning-Architecture)
 - [개발 환경](Planning-Environment)
 - [개발 규칙](Planning-Dev-Rules)
 - [단계별 카드](Planning-Phase-Cards)
 - [도메인별 만들 것 — API · 이벤트](Planning-Deliverables)
-- [용어](Planning-Glossary)
 - [운영 · 모니터링](Planning-Operations)
 - [변경 내역](Planning-Changelog)
 

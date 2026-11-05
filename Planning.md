@@ -1,34 +1,28 @@
-**목차** · [이 분야의 글](#이-분야의-글) · [v2.0 안내](#v20-안내)
+**목차** · [v2.0 안내](#v20-안내)
 
 ---
 
-Kidly 최종 프로젝트 기획서 v2.0 · 2026-11-02 · develop `ef9028c5` 기준
+v2.0 · 2026-11-02 · develop `ef9028c5` 기준
 
-## 이 분야의 글
+### 기획
 
-- **[프로젝트 소개](Planning-Intro)**  
-  프로젝트 이름 · 판매하는 상품 · 프로젝트 개요 · 타겟 고객 · 주요 기능 외
-- **[범위와 일정](Planning-Scope)**  
-  범위 · 현재 적용값 · 미정 · 제안 · 일정
-- **[전체 그림](Planning-Architecture)**  
-  전체 구성 · 모듈 구성 · 모듈 연결 지도 · 주문 전까지 · 구매에서 정산까지 외
-- **[주요 정책](Planning-Policies)**  
-  주문은 결제대기로 저장한 뒤, 상품이 재고를 차감 (선점)합니다.
-- **[개발 환경](Planning-Environment)**  
-  기술 스택 · 저장소 · 데이터 모델 변경 (최종)
-- **[개발 규칙](Planning-Dev-Rules)**  
-  API 공통 규칙 · 이벤트 규약 · 다른 도메인 정보가 필요할 때 · 폴더 · 테스트 · Git
-- **[단계별 카드](Planning-Phase-Cards)**  
-  공통 초기 데이터 · ① 회원 · 자녀 프로필 등록 · ② 상품 등록 · ③ 사이즈 · 상품 추천 (최종: AI 추천) · ④ 주문과 결제 외
-- **[도메인별 만들 것 — API · 이벤트](Planning-Deliverables)**  
-  회원 · maruhxn · 상품 · heojungseok · 검색 · codes-gy (새 표) · 추천 · heojungseok · 주문 · L2J92 외
-- **[용어](Planning-Glossary)**  
-  
-- **[운영 · 모니터링](Planning-Operations)**  
-  흐름 네 가지 · 오는 알림 · 이럴 땐 여기서 · 운영 규칙 · 아직 볼 수 없는 것
-- **[변경 내역](Planning-Changelog)**  
-  v1.1 예비판 → v2.0 (최종) · v1.0 → v1.1 예비판
+- **[프로젝트 소개](Planning-Intro)** · Kidly가 무엇이고 누구를 위한 서비스인지
+- **[범위와 일정](Planning-Scope)** · 이번에 하는 것과 안 하는 것, 마감 일정
+- **[주요 정책](Planning-Policies)** · 주문 · 재고 · 결제 상태가 바뀌는 규칙
+- **[용어](Planning-Glossary)** · 팀이 같은 뜻으로 쓰는 말
 
+### 설계
+
+- **[전체 그림](Planning-Architecture)** · 서비스 구성과 주문부터 정산까지의 흐름 그림
+- **[개발 환경](Planning-Environment)** · 기술 스택, 저장소, 데이터 모델 변경
+- **[개발 규칙](Planning-Dev-Rules)** · API · 이벤트 · 도메인 사이 호출에서 지킬 것
+
+### 진행
+
+- **[단계별 카드](Planning-Phase-Cards)** · ①~⑧ 단계마다 만들 것과 완료 기준
+- **[도메인별 만들 것](Planning-Deliverables)** · 도메인마다 남은 API · 이벤트와 담당
+- **[운영 · 모니터링](Planning-Operations)** · 대시보드와 알림, 문제가 생겼을 때 볼 곳
+- **[변경 내역](Planning-Changelog)** · 판마다 바뀐 것
 ## v2.0 안내
 
 > **이 문서는 최종 프로젝트 기획서 v2.0입니다.** 세미 기획서 v1.1 예비판(10/19)에 각 도메인이 11/2까지 정리한 최종 프로젝트 내용(결제 · 지갑 · 검색, AI 추천, 주문, 커뮤니티, 정산)과 develop 코드(`ef9028c5`)를 합쳤습니다.
