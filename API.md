@@ -216,4 +216,4 @@
 | GET | `/api/v1/admin/community/dead-letters/{id}` | DLT 메시지 상세 | 🛠 |
 | POST | `/api/v1/admin/community/dead-letters/{id}/reprocess` | DLT 메시지 재처리 | 🛠 |
 
-<sub>원본 `docs/api/README.md` @ `3c2cb27`</sub>
+<sub>원본 `docs/api/README.md` @ `preview`</sub>
