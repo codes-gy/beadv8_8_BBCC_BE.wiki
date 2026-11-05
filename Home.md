@@ -1,15 +1,14 @@
-팀이 함께 지키는 문서를 둔다. 누구나 PR로 고치고, 누가 언제 무엇을 바꿨는지는 git 이력으로 본다.
+Kidly 팀 문서. 원본은 레포의 `docs/`이고, develop에 머지되면 GitHub 위키에도 올라간다.
 
-| 문서 | 위치 | 고치는 때 |
-|---|---|---|
-| Kafka 이벤트 규칙 · 토픽 표 | [kafka/events.md](Kafka-Events) | 이벤트를 만들거나 바꾸는 PR에서 같은 PR 안에 받는 곳 칸까지 고친다 |
-| API 목록 | [api/README.md](API) | API를 추가하거나 바꾸는 PR에서 같은 PR 안에 고친다. 요청 · 응답은 Swagger에서 본다 |
-| 기획서 | [planning/proposal.md](Planning-Proposal) | 기획이 바뀔 때. 리뷰어로 팀원 전체를 지정한다 |
+- [기획서](Planning-Proposal): 범위 · 일정 · 정책
+- [API 목록](API): 도메인별 API와 권한
+- [Kafka 이벤트 규칙](Kafka-Events): 이벤트 형식과 토픽
 
-- 파일 이름에 날짜나 판 번호를 붙이지 않는다. 이전 내용은 `git log -p <파일>`로 본다.
-- 문서만 고칠 때는 `docs:` 커밋으로 올린다.
-- 그림은 문서 옆 `images/` 폴더에 둔다.
+## 고칠 때
 
----
+- 레포의 `docs/`를 PR로 고친다. 위키에서 고친 내용은 다음 동기화 때 덮어쓰인다
+- API · 이벤트를 바꾸는 PR에서 해당 문서도 같이 고친다(이벤트는 받는 곳 칸까지). 기획서 PR은 팀원 전체가 리뷰한다
+- 문서만 고칠 때는 `docs:` 커밋으로 올린다. 그림은 문서 옆 `images/`에 둔다
+- 파일 이름에 날짜 · 판 번호를 붙이지 않는다. 이전 내용은 `git log -p <파일>`로 본다
 
-> 원본: `docs/README.md` @ `3c2cb27` · 이 페이지는 자동으로 만들어진다. 수정은 레포의 `docs/`에서 PR로 한다.
+<sub>원본 `docs/README.md` @ `3c2cb27`</sub>
