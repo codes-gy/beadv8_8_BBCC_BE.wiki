@@ -1,5 +1,3 @@
-# Kidly Kafka 이벤트 규칙
-
 ## 0. 원칙
 
 **바꾸면 다른 도메인이 깨지는 것은 팀 규칙으로 지키고, 다른 도메인에 영향이 없는 구현은 각 도메인이 정합니다.**
@@ -283,4 +281,4 @@ ConcurrentKafkaListenerContainerFactory<String, String> paymentKafkaListenerCont
 
 ---
 
-> 원본: `docs/kafka/events.md` @ `c167e7f9` · 이 페이지는 자동으로 만들어진다. 수정은 레포의 `docs/`에서 PR로 한다.
+> 원본: `docs/kafka/events.md` @ `3c2cb27` · 이 페이지는 자동으로 만들어진다. 수정은 레포의 `docs/`에서 PR로 한다.

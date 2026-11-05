@@ -1,5 +1,3 @@
-# API 목록
-
 도메인마다 어떤 API가 있고 무엇을 하는지 적는다. 요청 · 응답 칸과 타입은 Swagger에서 본다.
 
 - Swagger: Gateway로 연다(로컬 `http://localhost:8083/swagger-ui.html`). 오른쪽 위 목록에서 서비스를 고른다
@@ -216,4 +214,4 @@
 
 ---
 
-> 원본: `docs/api/README.md` @ `c167e7f9` · 이 페이지는 자동으로 만들어진다. 수정은 레포의 `docs/`에서 PR로 한다.
+> 원본: `docs/api/README.md` @ `3c2cb27` · 이 페이지는 자동으로 만들어진다. 수정은 레포의 `docs/`에서 PR로 한다.
